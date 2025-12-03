@@ -1,0 +1,52 @@
+body{background-color: rgb(0, 0, 88);}
+
+.n{
+background-color: rgb(1, 110, 1);
+width: 250px;
+height: 350px;
+color: greenyellow;
+text-align: center;
+display: flex;
+padding: 5px;
+align-items: center;
+margin-top: 200px;
+margin-left: 650px;
+position: relative;
+overflow: hidden;
+}
+
+div:after{
+content: "";
+width: 200px;
+height: 500px;
+background: #ff006a;
+background: linear-gradient(90deg, rgba(255, 0, 106, 1) 0%, rgba(206, 222, 60, 1) 54%, rgba(0, 255, 21, 1) 100%);
+position: absolute;
+animation: h infinite linear 3s;
+z-index: 1;
+
+
+}
+@keyframes h {
+0% { rotate: 0deg;}
+100%{ rotate: 360deg;}
+
+}
+div::before{
+    content: "";
+    width: 250px;
+    height: 340px;
+    background-color: rgb(1, 110, 1);
+    position: absolute;
+   
+    z-index: 2;
+}
+@keyframes j { 
+    0%{ rotate: 0deg;}
+    100%{rotate: 360deg;}
+}
+h1{color: greenyellow;
+margin-left: 31%;
+top: 350px;
+position: absolute;
+z-index: 3;}
